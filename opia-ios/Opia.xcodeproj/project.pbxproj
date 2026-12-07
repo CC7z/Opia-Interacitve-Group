@@ -1,0 +1,323 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		657074E53171EB41D9BF2969 /* OpiaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8551DE93DF9C577633C110BB /* OpiaApp.swift */; };
+		A115229943DC08524D4450C3 /* LabBranch.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF8F70FB463C775B4F1AFEB7 /* LabBranch.swift */; };
+		348E3744C5BA9DC4D0842CAB /* OpiaPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 823A60086F3A9B4145484116 /* OpiaPreferences.swift */; };
+		7B7B28392D1F65564624B7AA /* OpiaHaptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F414FFDF2DB7FB7A484DD547 /* OpiaHaptics.swift */; };
+		CC12DB6A7941C913745EEB66 /* LocalLabSchemeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D453BBB5FF79840291C3378A /* LocalLabSchemeHandler.swift */; };
+		6976A6231C9080F7278BB08D /* OpiaTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A9D597CA7891D4744B110C /* OpiaTheme.swift */; };
+		A98599B9905635DA44062841 /* OpiaSplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB3A95A4C3C19E6F2A90BC65 /* OpiaSplashView.swift */; };
+		0F91DB74F8A1851332EA03F9 /* OnboardingGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30F66BF3B92CE7CDE93F1BB9 /* OnboardingGuideView.swift */; };
+		B5EC017320265E0EE4182B62 /* OpiaHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A622231B46D4EFEB8AC70B1 /* OpiaHomeView.swift */; };
+		88382397A9C3B5A29C5958BA /* LabWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C59DD68DCE3D39403AECF01 /* LabWebView.swift */; };
+		17C8C4D4DF6C176FDF5CB7C0 /* OpiaSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41A66A55D59E6666EDF751D8 /* OpiaSettingsSheet.swift */; };
+		C3F041251A9812FB47CEED4E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D103445FE21E8FBB0D7ACE /* ContentView.swift */; };
+		99810209AD4FE3320BC122AD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 58F02208A1E6A99468703A4E /* Assets.xcassets */; };
+		9281401981B77C518D9D7212 /* Labs in Resources */ = {isa = PBXBuildFile; fileRef = 35332911E85AFD216DA667B2 /* Labs */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8551DE93DF9C577633C110BB /* OpiaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpiaApp.swift; sourceTree = "<group>"; };
+		BF8F70FB463C775B4F1AFEB7 /* LabBranch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabBranch.swift; sourceTree = "<group>"; };
+		823A60086F3A9B4145484116 /* OpiaPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpiaPreferences.swift; sourceTree = "<group>"; };
+		F414FFDF2DB7FB7A484DD547 /* OpiaHaptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpiaHaptics.swift; sourceTree = "<group>"; };
+		D453BBB5FF79840291C3378A /* LocalLabSchemeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalLabSchemeHandler.swift; sourceTree = "<group>"; };
+		B8A9D597CA7891D4744B110C /* OpiaTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpiaTheme.swift; sourceTree = "<group>"; };
+		CB3A95A4C3C19E6F2A90BC65 /* OpiaSplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpiaSplashView.swift; sourceTree = "<group>"; };
+		30F66BF3B92CE7CDE93F1BB9 /* OnboardingGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingGuideView.swift; sourceTree = "<group>"; };
+		0A622231B46D4EFEB8AC70B1 /* OpiaHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpiaHomeView.swift; sourceTree = "<group>"; };
+		2C59DD68DCE3D39403AECF01 /* LabWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabWebView.swift; sourceTree = "<group>"; };
+		41A66A55D59E6666EDF751D8 /* OpiaSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpiaSettingsSheet.swift; sourceTree = "<group>"; };
+		41D103445FE21E8FBB0D7ACE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		479563570DC0B43F54C9CF8C /* Opia.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Opia.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6562F23DEC0DBDA78A04B4B8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		58F02208A1E6A99468703A4E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		35332911E85AFD216DA667B2 /* Labs */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Labs; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A6E8E7DF88D31078DBF4E18B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		450B220DE8EEB27904FC3DC4 = {
+			isa = PBXGroup;
+			children = (
+				D8049E935404983273CB3F63 /* Opia */,
+				30772F61AC9BDC8631745269 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		30772F61AC9BDC8631745269 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				479563570DC0B43F54C9CF8C /* Opia.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D8049E935404983273CB3F63 /* Opia */ = {
+			isa = PBXGroup;
+			children = (
+				8551DE93DF9C577633C110BB /* OpiaApp.swift */,
+				9CF43B31E8845D861542A38E /* Models */,
+				564EAF51B7DD4639ADD9B985 /* Services */,
+				7999BCA23EC4E9B2C00838D3 /* Theme */,
+				C454586A1F4E28C340BDC1AD /* Views */,
+				45B877375D6D6297BAAF2860 /* Resources */,
+				58F02208A1E6A99468703A4E /* Assets.xcassets */,
+				6562F23DEC0DBDA78A04B4B8 /* Info.plist */,
+			);
+			path = Opia;
+			sourceTree = "<group>";
+		};
+		9CF43B31E8845D861542A38E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BF8F70FB463C775B4F1AFEB7 /* LabBranch.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		564EAF51B7DD4639ADD9B985 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				823A60086F3A9B4145484116 /* OpiaPreferences.swift */,
+				F414FFDF2DB7FB7A484DD547 /* OpiaHaptics.swift */,
+				D453BBB5FF79840291C3378A /* LocalLabSchemeHandler.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7999BCA23EC4E9B2C00838D3 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				B8A9D597CA7891D4744B110C /* OpiaTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		C454586A1F4E28C340BDC1AD /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CB3A95A4C3C19E6F2A90BC65 /* OpiaSplashView.swift */,
+				30F66BF3B92CE7CDE93F1BB9 /* OnboardingGuideView.swift */,
+				0A622231B46D4EFEB8AC70B1 /* OpiaHomeView.swift */,
+				2C59DD68DCE3D39403AECF01 /* LabWebView.swift */,
+				41A66A55D59E6666EDF751D8 /* OpiaSettingsSheet.swift */,
+				41D103445FE21E8FBB0D7ACE /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		45B877375D6D6297BAAF2860 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				35332911E85AFD216DA667B2 /* Labs */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		215CAE8075013F5E2E5DE117 /* Opia */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 02FCC2BDE0CCA88BCBAA3FB5 /* Build configuration list for PBXNativeTarget "Opia" */;
+			buildPhases = (
+				65FA6119905E087A5E53253D /* Sources */,
+				A6E8E7DF88D31078DBF4E18B /* Frameworks */,
+				7997A58CB6F97DD5FFDE7900 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Opia;
+			productName = Opia;
+			productReference = 479563570DC0B43F54C9CF8C /* Opia.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1FDDBCF29C51315BCDDE7B98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					215CAE8075013F5E2E5DE117 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 4623F89214148A3820E2F59A /* Build configuration list for PBXProject "Opia" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				tr,
+				en,
+				Base,
+			);
+			mainGroup = 450B220DE8EEB27904FC3DC4;
+			productRefGroup = 30772F61AC9BDC8631745269 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				215CAE8075013F5E2E5DE117 /* Opia */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7997A58CB6F97DD5FFDE7900 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99810209AD4FE3320BC122AD /* Assets.xcassets in Resources */,
+				9281401981B77C518D9D7212 /* Labs in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		65FA6119905E087A5E53253D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				657074E53171EB41D9BF2969 /* OpiaApp.swift in Sources */,
+				A115229943DC08524D4450C3 /* LabBranch.swift in Sources */,
+				348E3744C5BA9DC4D0842CAB /* OpiaPreferences.swift in Sources */,
+				7B7B28392D1F65564624B7AA /* OpiaHaptics.swift in Sources */,
+				CC12DB6A7941C913745EEB66 /* LocalLabSchemeHandler.swift in Sources */,
+				6976A6231C9080F7278BB08D /* OpiaTheme.swift in Sources */,
+				A98599B9905635DA44062841 /* OpiaSplashView.swift in Sources */,
+				0F91DB74F8A1851332EA03F9 /* OnboardingGuideView.swift in Sources */,
+				B5EC017320265E0EE4182B62 /* OpiaHomeView.swift in Sources */,
+				88382397A9C3B5A29C5958BA /* LabWebView.swift in Sources */,
+				17C8C4D4DF6C176FDF5CB7C0 /* OpiaSettingsSheet.swift in Sources */,
+				C3F041251A9812FB47CEED4E /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		381719601BF57419E038C5F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C12C5BE685ACDC8E7E8020CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		21FC0252F88F0933ACFCFD5D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Opia/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.opia.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		04441EF25972B14D15F61E24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Opia/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.opia.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4623F89214148A3820E2F59A /* Build configuration list for PBXProject "Opia" */ = {
+			isa = XCBuildConfigurationList;
+			buildConfigurations = (
+				381719601BF57419E038C5F4 /* Debug */,
+				C12C5BE685ACDC8E7E8020CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		02FCC2BDE0CCA88BCBAA3FB5 /* Build configuration list for PBXNativeTarget "Opia" */ = {
+			isa = XCBuildConfigurationList;
+			buildConfigurations = (
+				21FC0252F88F0933ACFCFD5D /* Debug */,
+				04441EF25972B14D15F61E24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1FDDBCF29C51315BCDDE7B98 /* Project object */;
+}

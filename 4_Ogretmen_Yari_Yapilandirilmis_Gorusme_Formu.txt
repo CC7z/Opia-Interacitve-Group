@@ -1,0 +1,111 @@
+================================================================================
+4. BÖLÜM: ÖĞRETMEN YARI YAPILANDIRILMIŞ GÖRÜŞME FORMU (NİTEL VERİ)
+Proje: Opia İnteraktif Ders Anlatım Aracı ve Sanal Deney Ortamı
+Araştırma Deseni: Açımlayıcı Sıralı Karma Yöntem (2. Aşama - Nitel Veri)
+================================================================================
+
+[MEB ARAŞTIRMA İZNİ BAŞVURU DOSYASI İÇİN AMAÇ VE UYGULAMA YÖNERGESİ]
+--------------------------------------------------------------------------------
+Amaç ve Uygulama Yönergesi:
+Bu yarı yapılandırılmış görüşme formu; Opia bütünleşik eğitim platformunu
+derslerinde aktif olarak kullanan Fen Bilimleri, Fizik, Kimya, Biyoloji ve
+Matematik/Geometri branş öğretmenlerinin pedagojik deneyimlerini, akıllı
+tahta/sınıf içi öğretim akışına etkilerini, karşılaştıkları güçlü ve zayıf
+yönleri ve platformun sonraki sürümlerine yönelik geliştirme önerilerini
+(iterasyon verisi) derinlemesine toplamak amacıyla hazırlanmıştır. Görüşmeler,
+araştırmaya katılan üç farklı eğitim kurumundaki (devlet fen lisesi, özel
+ortaokul-lise, özel öğretim kursu) gönüllü öğretmenlerle 10-15 dakikalık yüz
+yüze görüşmeler şeklinde gerçekleştirilecektir. Katılımcı kimlikleri gizli
+tutulacak, veriler K1, K2 gibi anonim kodlarla yalnızca bilimsel araştırma
+amacıyla analiz edilecektir.
+
+
+================================================================================
+GÖRÜŞME BİLGİ VE AÇILIŞ PROTOKOLÜ
+================================================================================
+Katılımcı Kodu : K___  (Ad-soyad kesinlikle yazılmaz)
+Branş / Kıdem  : ______________________ / ___ yıl
+Kurum Türü     : [ ] Devlet Fen Lisesi   [ ] Özel Ortaokul-Lise   [ ] Özel Öğretim Kursu
+Görüşme Tarihi : ___ / ___ / 202_    Süre: ___ dk
+
+Görüşmeci Açılış Notu:
+"Sayın Hocam, çalışmamızda nicel anket verilerini öğretmenlerimizin gerçek
+sınıf içi deneyimleriyle derinleştirmeyi amaçlıyoruz. Opia platformunun güçlü
+yönleri kadar ders akışında karşılaştığınız aksaklıkları ve eksik gördüğünüz
+noktaları da duymak projemizin geliştirilmesi açısından son derece kıymetlidir."
+
+
+================================================================================
+GÖRÜŞME SORULARI VE DERİNLEŞTİRİCİ SONDAJLAR (7 SORU)
+================================================================================
+
+Soru 1 (Platform Geçişsizliği ve Ders Akışı):
+Akıllı tahtada veya çevrim içi/hibrit derste farklı web siteleri ve programlar
+(PhET, GeoGebra, Desmos, ayrı video/animasyon sekmeleri) arasında geçiş
+yapmadan tek bir çatı platform üzerinden ders işlemek sınıf içi akışınızı nasıl
+etkiledi?
+  - Sondaj 1a: Derse başlama, araç kurma ve tahtada zaman yönetimi açısından
+    somut bir fark gözlemlediniz mi?
+  - Sondaj 1b: Dersin ritmini bölen veya kurulumu uzatan bir durum yaşadınız mı?
+
+--------------------------------------------------------------------------------
+Soru 2 (Sadeleştirilmiş Arayüz ve Öğrenci Katılımı):
+Ortaokul/lise seviyesine göre sadeleştirilmiş arayüzün (katlanabilir katalog,
+geniş çalışma alanı, dokunmatik tuş takımı, sadeleştirilmiş mod geçişleri)
+öğrencilerin dikkatine ve derse katılımına etkisi nasıl oldu?
+  - Sondaj 2a: Öğrencilerin tahtaya kalkıp doğrudan araca müdahale etme
+    isteğinde bir değişim gözlemlediniz mi?
+  - Sondaj 2b: Özellikle görselleştirmeye ihtiyaç duyan veya akademik olarak
+    çekingen öğrencilerde nasıl bir tepki gözlemlediniz?
+
+--------------------------------------------------------------------------------
+Soru 3 (Mevcut Araçlarla Kıyaslama - Özgün Değer ve Pedagojik Katkı):
+Alanınızda daha önce bildiğiniz veya kullandığınız dijital araçlarla
+kıyasladığınızda, Opia'nın kendi branş modülünüzdeki (FizyOpia, KimyOpia,
+BiyOpia veya GeOpia) hangi özelliğini pedagojik açıdan en işlevsel buldunuz?
+  - Sondaj 3a (Branşa göre derinleştir):
+    * Fizik (FizyOpia): Canlı kuvvet vektörleri, yavaş çekim, hazır devre
+      şablonları veya 64 araçlık katalog anlatımınıza nasıl katkı sağladı?
+    * Kimya (KimyOpia): 125 maddelik iyon/stokiyometri motoru ve Canlı Tepkime
+      Gözlemi öğrencilerin hangi kavram yanılgılarını aşmasına yardımcı oldu?
+    * Biyoloji (BiyOpia): Kılavuzlu diseksiyon, 40x-1000x optik mikroskop,
+      enzim kinetiği veya kan grubu/DNA istasyonları kazanım aktarımını nasıl
+      etkiledi?
+    * Matematik/Geometri (GeOpia): 2B Öklid çizimleri, 3B cisim açınım
+      animasyonu ve kutu bloklu grafik klavyesi anlatımınızda nasıl bir fark
+      yarattı?
+
+--------------------------------------------------------------------------------
+Soru 4 (Laboratuvar Engellerinin Aşılması - İmkân, Güvenlik ve Etik):
+Kurumunuzdaki fiziksel laboratuvar imkânları, malzeme/kimyasal eksikliği,
+güvenlik riskleri veya etik sınırlılıklar nedeniyle normalde yaptıramadığınız
+etkinlikler açısından Opia nasıl bir boşluğu doldurdu?
+  - Sondaj 4a: Sanal deney ortamının gerçek laboratuvarın yerini tutamadığını
+    düşündüğünüz noktalar nerelerdir? İkisini derslerinizde nasıl dengelersiniz?
+
+--------------------------------------------------------------------------------
+Soru 5 (Kurum Türü ve Kademeye Uygunluk):
+Görev yaptığınız kurumun öğrenci profili ve sınav/müfredat temposu (Devlet Fen
+Lisesi / Özel Ortaokul-Lise / Özel Öğretim Kursu) düşünüldüğünde, Opia'nın
+mevcut zorluk düzeyi ve kapsamı öğrencilerinizin ihtiyacını ne ölçüde
+karşıladı?
+  - Sondaj 5a: Ortaokul ile lise veya kurs öğrencileri arasında içerik derinliği
+    açısından farklı beklentiler gözlemlediniz mi?
+
+--------------------------------------------------------------------------------
+Soru 6 (Teknik ve Kullanılabilirlik Sınırlılıkları):
+Sınıf içinde akıllı tahtada veya öğrenci cihazlarında uygulamayı kullanırken
+karşılaştığınız teknik aksaklıklar, arayüzde kafa karıştıran adımlar veya
+öğretmen/öğrenci kontrolünü zorlaştıran noktalar nelerdi?
+  - Sondaj 6a: Örneğin sürükle-bırak hassasiyeti, ekran çözünürlüğü,
+    metin/etiket okunabilirliği veya araç tepki hızında iyileştirilmesi gereken
+    bir durum yaşadınız mı?
+
+--------------------------------------------------------------------------------
+Soru 7 (İterasyon ve Sonraki Sürüm Önerileri):
+Opia'nın bir sonraki sürümünde branşınız ve ders anlatım pratiğiniz açısından
+"Şu özellik mutlaka eklenmeli" dediğiniz neler var?
+  - Sondaj 7a: Hangi eksik konu, deney veya araç öncelikli olarak eklenmeli?
+  - Sondaj 7b: Öğretmenler için hazır etkinlik senaryosu, veri dışa aktarma
+    veya çalışma/ekran görüntüsü kaydetme gibi yardımcı özelliklere ihtiyaç
+    duyuyor musunuz?

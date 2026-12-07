@@ -1,0 +1,39 @@
+{
+  "name": "geoopia",
+  "version": "1.0.0",
+  "description": "GeoOpia — Opia İnteraktif Matematik ve Geometri Modülü (3B Katı Cisimler & Açınım, 2B Parametrik Geometri, Basic Desmos AST Grafik Motoru)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "geometry",
+    "mathematics",
+    "3d-solids",
+    "unfolding-nets",
+    "graphing-calculator",
+    "ast",
+    "k12",
+    "opia"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.7.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

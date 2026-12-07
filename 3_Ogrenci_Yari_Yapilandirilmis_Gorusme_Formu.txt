@@ -1,0 +1,108 @@
+================================================================================
+3. BÖLÜM: ÖĞRENCİ YARI YAPILANDIRILMIŞ GÖRÜŞME FORMU (NİTEL VERİ)
+Proje: Opia İnteraktif Ders Anlatım Aracı ve Sanal Deney Ortamı
+Araştırma Deseni: Açımlayıcı Sıralı Karma Yöntem (2. Aşama - Nitel Veri)
+================================================================================
+
+[MEB ARAŞTIRMA İZNİ BAŞVURU DOSYASI İÇİN AMAÇ VE UYGULAMA YÖNERGESİ]
+--------------------------------------------------------------------------------
+Amaç ve Uygulama Yönergesi:
+Bu yarı yapılandırılmış görüşme formu; Açımlayıcı Sıralı Karma Yöntem deseninin
+ikinci aşaması olarak, nicel anketlerden elde edilen kullanılabilirlik ve
+öğrenme puanlarının arkasındaki nedenleri derinlemesine anlamak ve TÜBİTAK
+2204-A araştırma raporuna doğrudan katılımcı deneyimini yansıtan nitel bulgular
+(doğrudan alıntılar) kazandırmak amacıyla hazırlanmıştır. Görüşmeler; platformu
+derslerinde aktif olarak kullanmış, farklı kurum türlerinden (devlet fen lisesi,
+özel ortaokul-lise, özel öğretim kursu) gönüllü olarak seçilen öğrencilerle yüz
+yüze ve bireysel olarak 5-10 dakika süreyle gerçekleştirilecektir. Veli onam
+formu olmayan öğrencilerle görüşme yapılmayacak; görüşme kayıtları veya yazılı
+notlar anonim kodlarla (Ö1, Ö2 vb.) saklanarak yalnızca bilimsel analiz için
+kullanılacaktır.
+
+
+================================================================================
+GÖRÜŞME BİLGİ VE AÇILIŞ PROTOKOLÜ
+================================================================================
+Katılımcı Kodu : Ö___  (Ad-soyad kesinlikle yazılmaz)
+Kurum Türü     : [ ] Devlet Fen Lisesi   [ ] Özel Ortaokul-Lise   [ ] Özel Öğretim Kursu
+Sınıf Düzeyi   : ___
+Görüşme Tarihi : ___ / ___ / 202_    Süre: ___ dk
+
+Görüşmeci Açılış Konuşması:
+"Merhaba, derslerde kullandığın Opia uygulamasıyla ilgili senin gerçek
+deneyimlerini dinlemek istiyorum. Burada doğru ya da yanlış bir cevap yok;
+beğendiğin yönler kadar zorlandığın veya beğenmediğin noktaları da açıkça
+paylaşman bizim için çok değerli. Adın hiçbir yerde geçmeyecek. Hazırsan
+başlayalım."
+
+
+================================================================================
+GÖRÜŞME SORULARI VE DERİNLEŞTİRİCİ SONDAJLAR (7 SORU)
+================================================================================
+
+Soru 1 (Önceki Deneyimlerle Karşılaştırma ve Arayüz Algısı):
+Daha önce derslerde veya evde başka bir sanal deney ya da geometri/grafik çizim
+aracı (PhET, GeoGebra, Desmos gibi) kullandın mı? Onları kullanırken en çok
+nerelerde zorlanıyordun veya kafan karışıyordu; Opia'da bu deneyim nasıl değişti?
+  - Sondaj 1a: Ekranın sade olması (sağdaki kataloğu gizleyebilmek veya tek
+    ekrandan ders araçlarına ulaşmak) dikkatini nasıl etkiledi?
+  - Sondaj 1b: Opia'da hâlâ karmaşık veya kafa karıştırıcı gelen bir ekran ya da
+    düğme oldu mu?
+
+--------------------------------------------------------------------------------
+Soru 2 (Modül ve Araç Bazlı Kavramsal Anlama):
+Opia'yı kullanırken hangi dersin hangi aracında "Evet, şimdi bu konuyu
+gerçekten kafamda canlandırdım" dediğini hissettin? Bize o anı anlatabilir misin?
+  - Sondaj 2a (Öğrencinin yanıtına göre ilgili modülü sor):
+    * Fizik (FizyOpia): Kuvvet vektörlerini, yavaş çekimi veya seri/paralel
+      devre bağlantılarını görmek konuyu anlamanı nasıl etkiledi?
+    * Kimya (KimyOpia): Cam kaplarda maddeleri karıştırıp Canlı Tepkime Gözlemi
+      ekranından renk, çökelme veya pH değişimini anlık izlemek nasıl bir
+      fark yarattı?
+    * Biyoloji (BiyOpia): Neşter ve pensle organ incelemek, 40x-1000x optik
+      mikroskopla bakmak veya enzim/kan grubu testlerini yapmak konuyu nasıl
+      somutlaştırdı?
+    * Geometri (GeOpia): 3 boyutlu cisimlerin açınımını kaydırıcıyla açıp
+      kapatmak veya 2B şekillerde yükseklik/açıortay/grafik görmek nasıl bir
+      fark oluşturdu?
+
+--------------------------------------------------------------------------------
+Soru 3 (Etkileşim, Deneme-Yanılma ve Güvenli Öğrenme):
+Okul laboratuvarında veya tahtada normalde yapamadığın bir deneyi ya da çizimi
+Opia'da kendi başına denemek nasıl bir histi?
+  - Sondaj 3a: Yanlış bir değer girdiğinde (örneğin çok yüksek sıcaklık, yanlış
+    kablo bağlantısı veya hatalı denklem) ne yaptın?
+  - Sondaj 3b: Hata yapmaktan çekinmeden tekrar tekrar deneyebilmek öğrenmeni
+    nasıl etkiledi?
+
+--------------------------------------------------------------------------------
+Soru 4 (Akıllı Tahta ve Bireysel Cihaz Kullanım Akıcılığı):
+Opia'yı sınıfta akıllı tahtada veya kendi bilgisayarında/tabletinde kullanırken
+kontrolleri (sürükle-bırak yapmayı, dokunmatik sayısal tuş takımını, kutu
+bloklu matematik klavyesini veya alttaki el aleti kemerini) kullanmak nasıldı?
+  - Sondaj 4a: Hangi işlem seni yavaşlattı ya da zorladı? Örneğin değer
+    değiştirmek, kablo bağlamak, neşterle kesi yapmak veya fonksiyon yazmak
+    kolay mıydı?
+
+--------------------------------------------------------------------------------
+Soru 5 (Tek Çatı Altında Toplamanın Etkisi):
+Fizik, Kimya, Biyoloji ve Geometri araçlarının birbirine benzeyen tek bir düzen
+içinde toplanması senin için ne değiştirdi?
+  - Sondaj 5a: Bir dersten diğerine geçtiğinde (örneğin Kimya'dan Biyoloji'ye
+    veya Geometri'den Fizik'e) aracı yeniden öğrenmen gerekti mi, yoksa hemen
+    alışabildin mi?
+
+--------------------------------------------------------------------------------
+Soru 6 (Derse İlgi ve Motivasyon):
+Opia ile işlenen bir ders ile sadece kitap/tahta üzerinden işlenen bir dersi
+karşılaştırdığında, derse odaklanman ve dersten aldığın keyif açısından nasıl
+bir fark hissettin?
+  - Sondaj 6a: Eve gidince veya sınava hazırlanırken konuyu tekrar etmek için
+    Opia'yı açma isteği duydun mu?
+
+--------------------------------------------------------------------------------
+Soru 7 (Eksikler ve Geliştirme Önerileri):
+Opia'yı tasarlayan ekipten biri olsaydın, kullandığın modülde "Şu eksik kalmış,
+şu özelliği mutlaka ekleyin veya düzeltin" diyeceğin şey ne olurdu?
+  - Sondaj 7a: Kullanırken takıldığın, beklediğin sonucu vermeyen ya da keşke
+    şöyle olsaydı dediğin somut bir araç var mı?

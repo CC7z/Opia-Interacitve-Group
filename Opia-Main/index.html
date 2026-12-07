@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Opia - FizyOpia, KimyOpia, BiyOpia ve GeOpia interaktif bilim ve matematik laboratuvarları ana portalı.">
+  <title>Opia | İnteraktif Bilim ve Matematik Laboratuvarları</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Opia Ana Sayfa">
+        <img id="opia-logo" src="./assets/opia-logo-light.png" alt="Opia" draggable="false">
+      </a>
+
+      <nav class="header-nav" aria-label="Sayfa Bölümleri">
+        <a href="#laboratuvarlar" class="nav-link">Laboratuvarlar</a>
+        <a href="#mobil" class="nav-link">Mobil Uygulama</a>
+        <a href="#ozellikler" class="nav-link">Mimari</a>
+        <a href="https://mathopiatr.com" class="nav-link" target="_blank" rel="noopener noreferrer">Mathopia</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Tema değiştir">Karanlık Tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-tagline">Etkileşimli Laboratuvar Ekosistemi</p>
+          <h1>Dört temel bilim dalı, tek hızlı ve erişilebilir laboratuvar deneyimi</h1>
+          <p class="hero-lead">
+            FizyOpia, KimyOpia, BiyOpia ve GeOpia; öğrencilerin ve öğretmenlerin karmaşık kurulumlara ihtiyaç duymadan gerçek zamanlı deneyler, 3B modeller ve matematiksel çizimler yapmasını sağlar.
+          </p>
+
+          <div class="quick-launch" aria-label="Alt Alan Adı Kısayolları">
+            <a href="https://fizyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer" class="launch-chip" data-accent="fizyopia">
+              <span class="chip-dot"></span>FizyOpia
+            </a>
+            <a href="https://kimyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer" class="launch-chip" data-accent="kimyopia">
+              <span class="chip-dot"></span>KimyOpia
+            </a>
+            <a href="https://biyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer" class="launch-chip" data-accent="biyopia">
+              <span class="chip-dot"></span>BiyOpia
+            </a>
+            <a href="https://geopia.mathopiatr.com" target="_blank" rel="noopener noreferrer" class="launch-chip" data-accent="geopia">
+              <span class="chip-dot"></span>GeOpia
+            </a>
+          </div>
+        </div>
+
+        <section class="stage-panel" aria-label="Dal Önizleme Sahnesi">
+          <div class="stage-tabs" role="tablist" aria-label="Laboratuvar Seçici">
+            <button type="button" role="tab" class="stage-tab active" data-branch="fizyopia" aria-selected="true">FizyOpia</button>
+            <button type="button" role="tab" class="stage-tab" data-branch="kimyopia" aria-selected="false">KimyOpia</button>
+            <button type="button" role="tab" class="stage-tab" data-branch="biyopia" aria-selected="false">BiyOpia</button>
+            <button type="button" role="tab" class="stage-tab" data-branch="geopia" aria-selected="false">GeOpia</button>
+          </div>
+
+          <div id="branch-stage" class="stage-body" data-active-branch="fizyopia">
+            <div class="stage-accent-bar" aria-hidden="true"></div>
+            <div class="stage-content">
+              <div class="stage-head">
+                <img id="stage-logo" src="./assets/fizyopia-light.png" alt="FizyOpia" class="stage-logo" draggable="false">
+                <span id="stage-domain" class="stage-domain">fizyopia.mathopiatr.com</span>
+              </div>
+              <p id="stage-desc" class="stage-desc">
+                Seri ve paralel devreler, mekanik hareket, atışlar, optik kırılma ve elektromanyetizma deneyleri için vektörel fizik laboratuvarı.
+              </p>
+              <ul id="stage-modules" class="stage-modules">
+                <li>Serbest elektrik devresi kurulumu ve osiloskop ölçümü</li>
+                <li>Dinamik vektör gösterimi ve zaman ölçeği kontrolü</li>
+                <li>Akıllı tahta ve dokunmatik ekran uyumlu kontrol paleti</li>
+              </ul>
+              <div class="stage-footer">
+                <a id="stage-cta" href="https://fizyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer" class="stage-cta">
+                  FizyOpia Laboratuvarını Aç
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="laboratuvarlar" class="branches-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Doğrudan Laboratuvar Yönlendirmeleri</h2>
+          <p>Her dal kendi özel alt alan adı üzerinden tam ekran ve gecikmesiz olarak açılır.</p>
+        </div>
+
+        <div class="branch-grid">
+          <article class="branch-card" data-branch="fizyopia">
+            <div class="card-stripe" aria-hidden="true"></div>
+            <div class="card-inner">
+              <div class="card-top">
+                <img src="./assets/fizyopia-light.png" data-branch-logo="fizyopia" alt="FizyOpia" class="branch-logo" draggable="false">
+                <span class="domain-label">fizyopia.mathopiatr.com</span>
+              </div>
+              <p class="card-desc">
+                Elektrik devreleri, mekanik, atışlar ve dalga optiği için gerçek zamanlı sayısal fizik simülatörü.
+              </p>
+              <ul class="card-list">
+                <li>Vektörel kuvvet ve elektrik akımı görselleştirme</li>
+                <li>Hazır deney şablonları ve canlı prob ölçümü</li>
+                <li>Aydınlık ve karanlık tema ile uyarlanabilir performans</li>
+              </ul>
+              <a href="https://fizyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer" class="card-cta">
+                FizyOpia Uygulamasına Git
+              </a>
+            </div>
+          </article>
+
+          <article class="branch-card" data-branch="kimyopia">
+            <div class="card-stripe" aria-hidden="true"></div>
+            <div class="card-inner">
+              <div class="card-top">
+                <img src="./assets/kimyopia-light.png" data-branch-logo="kimyopia" alt="KimyOpia" class="branch-logo" draggable="false">
+                <span class="domain-label">kimyopia.mathopiatr.com</span>
+              </div>
+              <p class="card-desc">
+                İyon havuzu, stokiyometrik denge, asit baz titrasyonu ve faz değişimi içeren etkileşimli kimya tezgahı.
+              </p>
+              <ul class="card-list">
+                <li>Cam malzeme mıknatıs kenetlenmesi ve damlatma</li>
+                <li>Canlı pH, sıcaklık ve çökelme gözlem kaydı</li>
+                <li>Talep odaklı döngü ile boşta sıfır işlemci yükü</li>
+              </ul>
+              <a href="https://kimyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer" class="card-cta">
+                KimyOpia Uygulamasına Git
+              </a>
+            </div>
+          </article>
+
+          <article class="branch-card" data-branch="biyopia">
+            <div class="card-stripe" aria-hidden="true"></div>
+            <div class="card-inner">
+              <div class="card-top">
+                <img src="./assets/biyopia-light.png" data-branch-logo="biyopia" alt="BiyOpia" class="branch-logo" draggable="false">
+                <span class="domain-label">biyopia.mathopiatr.com</span>
+              </div>
+              <p class="card-desc">
+                Hücre organelleri, mikroskop incelemesi, fotosentez ve solunum tepkimeleri için çok modlu biyoloji ortamı.
+              </p>
+              <ul class="card-list">
+                <li>Yüksek çözünürlüklü mikroskop slaytı ve reaktif testi</li>
+                <li>Kalıtım çaprazlama ve enzim kinetiği analizleri</li>
+                <li>Dinamik tuval ölçekleme ile akıcı çizim performansı</li>
+              </ul>
+              <a href="https://biyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer" class="card-cta">
+                BiyOpia Uygulamasına Git
+              </a>
+            </div>
+          </article>
+
+          <article class="branch-card" data-branch="geopia">
+            <div class="card-stripe" aria-hidden="true"></div>
+            <div class="card-inner">
+              <div class="card-top">
+                <img src="./assets/geopia-light.png" data-branch-logo="geopia" alt="GeOpia" class="branch-logo" draggable="false">
+                <span class="domain-label">geopia.mathopiatr.com</span>
+              </div>
+              <p class="card-desc">
+                2B Öklid inşası, 3B katı cisim menteşeli açınımları ve blok tabanlı fonksiyon grafiği ortamı.
+              </p>
+              <ul class="card-list">
+                <li>Küp, prizma, piramit, silindir ve koni açınım motoru</li>
+                <li>Üçgen, dörtgen inşası ve etkileşimli tahta kalem seti</li>
+                <li>Kök, tepe ve kesişim noktalarını gösteren grafik çizici</li>
+              </ul>
+              <a href="https://geopia.mathopiatr.com" target="_blank" rel="noopener noreferrer" class="card-cta">
+                GeOpia Uygulamasına Git
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="mobil" class="mobile-section">
+      <div class="container">
+        <div class="mobile-panel">
+          <div class="mobile-copy">
+            <p class="hero-tagline">Doğal Mobil Deneyim</p>
+            <h2>Opia Android ve iOS Tek Uygulamada Dört Laboratuvar</h2>
+            <p class="mobile-lead">
+              Web arayüzünden bağımsız olarak Android (Jetpack Compose) ve iOS (SwiftUI) için geliştirilen yerel Opia mobil uygulaması; dört laboratuvarı tamamen çevrimdışı paket içinde birleştirir.
+            </p>
+            <div class="mobile-badges">
+              <span class="flat-badge">Android APK ve Gradle Projesi</span>
+              <span class="flat-badge">iOS SwiftUI ve Core Haptics</span>
+              <span class="flat-badge">İnternetsiz Tam Çalışma</span>
+            </div>
+          </div>
+
+          <div class="mobile-features">
+            <div class="mini-tile">
+              <h3>Yerel Titreşim Geri Bildirimi</h3>
+              <p>Slider kaydırma, kimyasal tepkime başlangıcı ve kap kenetlenmelerinde cihaz titreşim motoru anlık tepki verir.</p>
+            </div>
+            <div class="mini-tile">
+              <h3>Özel Açılış ve Tanıtım Rehberi</h3>
+              <p>Eş merkezli Opia animasyonu ve 5 adımlı etkileşimli rehber ile yeni kullanıcılar tüm dalları dakikalar içinde tanır.</p>
+            </div>
+            <div class="mini-tile">
+              <h3>Hızlı Dal Geçiş Çubuğu</h3>
+              <p>Aktif deneyi kaybetmeden FizyOpia, KimyOpia, BiyOpia ve GeOpia arasında tek dokunuşla geçiş yapın.</p>
+            </div>
+            <div class="mini-tile">
+              <h3>Donanıma Duyarlı Akıcılık</h3>
+              <p>Otomatik performans yöneticisi kare hızını ölçerek eski tablet ve telefonlarda bile donmayı engeller.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ozellikler" class="principles-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Platform İlkeleri</h2>
+          <p>Okul bilgisayarları, etkileşimli tahtalar ve kişisel cihazlar düşünülerek tasarlandı.</p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-card">
+            <h3>Düşük Donanım Dostu</h3>
+            <p>Aşırı gölge, gradyan ve arka plan zamanlayıcıları yerine talep odaklı hesaplama ve otomatik performans kademeleri kullanılır.</p>
+          </div>
+          <div class="principle-card">
+            <h3>Dokunmatik ve Tahta Uyumlu</h3>
+            <p>İki parmak yakınlaştırma, alt çekmece panelleri ve net dokunma hedefleri her ekran boyutunda tutarlı çalışır.</p>
+          </div>
+          <div class="principle-card">
+            <h3>Aydınlık ve Karanlık Tema</h3>
+            <p>Tüm dallar ortak tema tercihini paylaşır ve şeffaf logolar zemin rengine göre otomatik olarak uyarlanır.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img id="footer-logo" src="./assets/opia-logo-light.png" alt="Opia" draggable="false">
+        <span>Opia İnteraktif Laboratuvar Grubu</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://fizyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer">FizyOpia</a>
+        <a href="https://kimyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer">KimyOpia</a>
+        <a href="https://biyopia.mathopiatr.com" target="_blank" rel="noopener noreferrer">BiyOpia</a>
+        <a href="https://geopia.mathopiatr.com" target="_blank" rel="noopener noreferrer">GeOpia</a>
+        <a href="https://mathopiatr.com" target="_blank" rel="noopener noreferrer">mathopiatr.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

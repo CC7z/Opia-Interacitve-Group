@@ -1,0 +1,24 @@
+# Node / Vite / Vitest
+node_modules/
+.vite/
+.vitest-cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Android / Gradle / Kotlin
+.gradle/
+.kotlin/
+**/app/build/
+opia-android/local.properties
+*.iml
+.idea/
+
+# iOS / Xcode
+xcuserdata/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

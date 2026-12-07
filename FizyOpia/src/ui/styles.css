@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  --bg-app: #f2f6fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e5eef7;
+  --bg-hover: #d5e4f4;
+  --bg-canvas: #f2f6fa;
+  --grid-stroke: #dbe7f3;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #52657d;
+  --brand: #1e3a8a;
+  --brand-hover: #1d4ed8;
+  --brand-light: #0284c7;
+  --brand-soft: #e0f2fe;
+  --brand-soft-text: #0369a1;
+  --danger-bg: #fee2e2;
+  --danger-hover: #fecaca;
+  --danger-text: #b91c1c;
+  --warn-bg: #fef3c7;
+  --warn-text: #92400e;
+}
+
+[data-theme="dark"] {
+  --bg-app: #09111e;
+  --bg-surface: #101b2e;
+  --bg-subtle: #17263f;
+  --bg-hover: #1e3252;
+  --bg-canvas: #09111e;
+  --grid-stroke: #172742;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --brand: #1d4ed8;
+  --brand-hover: #2563eb;
+  --brand-light: #38bdf8;
+  --brand-soft: #0f294a;
+  --brand-soft-text: #7dd3fc;
+  --danger-bg: #3b1518;
+  --danger-hover: #531d21;
+  --danger-text: #fca5a5;
+  --warn-bg: #3b2a0f;
+  --warn-text: #fcd34d;
+}
+
+@layer base {
+  body {
+    font-family: 'Segoe UI Variable Text', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    overflow: hidden;
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+  }
+
+  code, pre, .font-mono {
+    font-family: 'Cascadia Mono', 'Consolas', 'Liberation Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Akıllı tahta dokunmatik ve kalem (stylus) tuval etkileşimi */
+.smartboard-canvas {
+  touch-action: none;
+  -ms-touch-action: none;
+  background-color: var(--bg-canvas);
+}
+
+/* Katalog kartları: esnek yükseklik, metin kesilmesi olmadan dengeli yerleşim */
+.catalog-card {
+  height: auto;
+  min-height: 126px;
+  padding: 10px;
+  gap: 6px;
+}
+
+@keyframes phet-dash-flow {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+
+.wire-flow-animate {
+  animation: phet-dash-flow var(--flow-duration, 1.2s) linear infinite;
+}
+
+@keyframes terminal-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 0.45;
+  }
+}
+
+.terminal-pulse-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: terminal-pulse 1.1s ease-in-out infinite;
+}
+
+@keyframes battery-short-shake {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-2px, 1px); }
+  50% { transform: translate(2px, -1px); }
+  75% { transform: translate(-1.5px, -1px); }
+}
+
+.battery-short-shake {
+  animation: battery-short-shake 0.16s ease-in-out infinite;
+}
+
+/* Otomatik performans azaltımı: Dengeli ve Tasarruf kademelerinde animasyonları durdur */
+[data-perf-tier="balanced"] .terminal-pulse-ring,
+[data-perf-tier="balanced"] .battery-short-shake,
+[data-perf-tier="low"] .wire-flow-animate,
+[data-perf-tier="low"] .terminal-pulse-ring,
+[data-perf-tier="low"] .battery-short-shake {
+  animation: none !important;
+}
+
+[data-perf-tier="low"] * {
+  transition-duration: 0ms !important;
+}
+
+/* İnce kaydırma çubuğu (Sağ Katalog Paneli) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-app);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-hover);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+
+html, body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.smartboard-canvas {
+  contain: layout style paint;
+}
+
+.catalog-card {
+  content-visibility: auto;
+  contain-intrinsic-size: 150px 132px;
+}

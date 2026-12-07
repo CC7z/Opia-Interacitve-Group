@@ -1,0 +1,23 @@
+name: Opia
+options:
+  bundleIdPrefix: com.opia
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Opia:
+    type: application
+    platform: iOS
+    sources:
+      - path: Opia
+        excludes:
+          - Resources/Labs/**
+      - path: Opia/Resources/Labs
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.opia.app
+        INFOPLIST_FILE: Opia/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"

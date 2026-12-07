@@ -1,0 +1,219 @@
+================================================================================
+1. BÖLÜM: ÖĞRENCİ NİCEL DEĞERLENDİRME ANKETİ (GOOGLE FORMS FORMATI)
+Proje: Opia İnteraktif Ders Anlatım Aracı ve Sanal Deney Ortamı
+Araştırma Deseni: Açımlayıcı Sıralı Karma Yöntem (1. Aşama - Nicel Veri)
+================================================================================
+
+[MEB ARAŞTIRMA İZNİ BAŞVURU DOSYASI İÇİN AMAÇ VE UYGULAMA YÖNERGESİ]
+--------------------------------------------------------------------------------
+Amaç ve Uygulama Yönergesi:
+Bu ölçek; ortaokul ve lise düzeyindeki öğrencilerin daha önce kullandıkları
+dağınık dijital eğitim araçları (GeoGebra, Desmos, PhET vb.) ile bütünleşik
+olarak geliştirilen Opia (FizyOpia, KimyOpia, BiyOpia ve GeOpia) platformunu
+arayüz karmaşıklığı/bilişsel yük, ders içi araç geçiş hızı, soyut kavramları
+görselleştirme ve derse yönelik ilgi/motivasyon boyutlarında karşılaştırmalı
+olarak değerlendirmelerini ve platformun genel kullanılabilirlik düzeyini
+belirlemeyi amaçlamaktadır. Uygulama, Aydın ili Efeler ilçesindeki belirlenen
+devlet fen lisesi, özel ortaokul-lise ve özel öğretim kursu öğrencilerine, ders
+saatleri aksatılmadan veli onam ve gönüllü katılım esasları çerçevesinde çevrim
+içi (Google Forms) ortamda yaklaşık 8-10 dakikada uygulanacaktır. Katılımcılardan
+ad, soyad, T.C. kimlik numarası veya okul numarası gibi hiçbir kişisel veri
+toplanmayacak; veriler yalnızca anonim olarak akademik raporlama amacıyla
+kullanılacaktır.
+
+
+================================================================================
+GOOGLE FORMS AKTARIM ŞABLONU
+================================================================================
+
+Form Başlığı:
+Opia Bütünleşik Eğitim Platformu - Öğrenci Değerlendirme Anketi
+
+Form Açıklaması:
+Sevgili Öğrenci, bu anket derslerde kullandığın Opia platformunun (Fizik,
+Kimya, Biyoloji ve Geometri/Matematik modülleri) kullanım kolaylığını ve
+öğrenmene katkısını değerlendirmek amacıyla hazırlanmıştır. Anket tamamen
+anonimdir; adın, soyadın veya kimlik bilgin istenmemektedir. Yanıtların
+yalnızca bilimsel bir araştırma (TÜBİTAK 2204-A) kapsamında değerlendirilecektir.
+Katılım gönüllülük esasına dayanır.
+
+
+--------------------------------------------------------------------------------
+KISIM 1: BİLGİLENDİRİLMİŞ ONAM VE DEMOGRAFİK BİLGİLER
+--------------------------------------------------------------------------------
+
+Soru 1. Araştırmaya gönüllü olarak katılmayı onaylıyorum.
+[Google Forms Tipi: Çoktan Seçmeli - Zorunlu]
+( ) Evet, onaylıyorum.
+( ) Hayır, katılmak istemiyorum. (Seçilirse formu sonlandır)
+
+Soru 2. Öğrenim gördüğün kurum türü nedir?
+[Google Forms Tipi: Çoktan Seçmeli - Zorunlu]
+( ) Devlet Fen Lisesi
+( ) Özel Ortaokul
+( ) Özel Lise
+( ) Özel Öğretim Kursu
+
+Soru 3. Sınıf düzeyin nedir?
+[Google Forms Tipi: Açılır Menü / Çoktan Seçmeli - Zorunlu]
+( ) 5. Sınıf
+( ) 6. Sınıf
+( ) 7. Sınıf
+( ) 8. Sınıf
+( ) 9. Sınıf
+( ) 10. Sınıf
+( ) 11. Sınıf
+( ) 12. Sınıf
+( ) Mezun (Özel Öğretim Kursu)
+
+Soru 4. Opia platformunda en sık kullandığın ders modülü hangisidir?
+[Google Forms Tipi: Çoktan Seçmeli - Zorunlu]
+( ) Fizik (FizyOpia - Mekanik, Basınç, Optik, Elektrik)
+( ) Kimya (KimyOpia - Sanal Kimya Laboratuvarı)
+( ) Biyoloji (BiyOpia - Diseksiyon, Islak Laboratuvar, Mikroskop)
+( ) Matematik / Geometri (GeOpia - 2B İnşa, 3B Açınım, Fonksiyon & Grafik)
+
+Soru 5. Opia'dan önce derslerde veya bireysel çalışmanda aşağıdaki dijital
+araçlardan hangilerini kullanmıştın?
+[Google Forms Tipi: Onay Kutuları (Birden fazla seçilebilir) - Zorunlu]
+[ ] PhET (Fizik/Kimya simülasyonları)
+[ ] GeoGebra (Geometri/Matematik)
+[ ] Desmos (Grafik çizimi)
+[ ] EBA / OGM Materyal etkileşimli içerikleri
+[ ] Daha önce benzer bir dijital simülasyon veya çizim aracı kullanmadım.
+
+
+--------------------------------------------------------------------------------
+KISIM 2: KARŞILAŞTIRMALI PEDAGOJİK VE ARAYÜZ DEĞERLENDİRME ÖLÇEĞİ (12 MADDE)
+--------------------------------------------------------------------------------
+[Google Forms Tipi: Doğrusal Ölçek (1-5) veya Çoktan Seçmeli Tablo]
+Ölçek:
+1 = Kesinlikle Katılmıyorum
+2 = Katılmıyorum
+3 = Kararsızım
+4 = Katılıyorum
+5 = Kesinlikle Katılıyorum
+
+Bölüm Açıklaması:
+Aşağıdaki ifadeleri, daha önce kullandığın farklı simülasyon/çizim araçları
+(PhET, GeoGebra, Desmos vb.) veya geleneksel ders materyalleri ile Opia
+platformunu karşılaştırarak 1 ile 5 arasında puanla.
+
+[A. Arayüz Karmaşıklığı ve Bilişsel Yük]
+1. Opia'nın sadeleştirilmiş ekran düzeni (katlanabilir sağ araç kataloğu ve
+   üst mod seçici), daha önce kullandığım karmaşık simülasyon veya çizim
+   programlarına göre aradığım aracı bulmamı kolaylaştırdı.
+   [1]  [2]  [3]  [4]  [5]
+
+2. Çalışma alanının (tuvalin) geniş olması ve ekranda gereksiz menü kalabalığı
+   bulunmaması, deney veya çizim sırasında dikkatimin dağılmasını önledi.
+   [1]  [2]  [3]  [4]  [5]
+
+3. Matematik/Geometri modülündeki kutu bloklu matematik klavyesi (kesir,
+   karekök, üs kutucukları) veya sayısal değer giriş penceresi (dokunmatik
+   tuş takımı), klavyeden karmaşık formül/kod yazmaya göre çok daha anlaşılırdı.
+   [1]  [2]  [3]  [4]  [5]
+
+[B. Ders İçi Araç Geçiş Hızı ve Akıcılık]
+4. Fizik, Kimya, Biyoloji ve Geometri araçlarına farklı web siteleri veya
+   programlar arasında geçiş yapmadan tek bir çatı altında ulaşabilmek ders
+   takibimi hızlandırdı.
+   [1]  [2]  [3]  [4]  [5]
+
+5. Aynı ders modülü içindeki farklı çalışma alanları arasında (örneğin
+   Geometri'de 2B şekillerden 3B cisim açınımlarına veya Biyoloji'de Diseksiyon
+   Tezgâhı'ndan Mikroskop & Analiz ekranına) tek tıkla geçebilmek zaman
+   kazandırdı.
+   [1]  [2]  [3]  [4]  [5]
+
+6. Hazır deney/çalışma kurulumları (örneğin Fizik'te seri/paralel devre
+   şablonları veya Kimya'da arama kutusuyla cam kap ve kimyasal ekleme) deneye
+   başlama süremi kısalttı.
+   [1]  [2]  [3]  [4]  [5]
+
+[C. Soyut Kavramları Görselleştirme ve Anlama Kolaylığı]
+7. Fizik'te canlı kuvvet vektörlerini ve yavaş çekim hareketini görmek ya da
+   Kimya'da Canlı Tepkime Gözlemi ekranından renk değişimi, çökelme ve pH
+   değişimini anlık izlemek soyut konuları kafamda canlandırmamı kolaylaştırdı.
+   [1]  [2]  [3]  [4]  [5]
+
+8. Geometri'de 3 boyutlu cisimlerin açınımını kaydırıcıyla adım adım açıp
+   kapatmak ve kesit/alan/hacim değerlerini eş zamanlı görmek, kitaptaki düz
+   çizimlere kıyasla konuyu daha net anlamamı sağladı.
+   [1]  [2]  [3]  [4]  [5]
+
+9. Biyoloji'de neşter ve pensle organları incelemek, 40x-1000x optik
+   mikroskopta preparat görmek veya enzim kinetiği/kan grubu testlerini
+   uygulamak, sadece okuyarak veya video izleyerek öğrenmeye göre daha kalıcı
+   oldu.
+   [1]  [2]  [3]  [4]  [5]
+
+[D. Derse Olan İlgi ve Motivasyon]
+10. Okul laboratuvarında tehlikeli veya malzeme yetersizliği nedeniyle
+    yapamadığımız deneyleri (asit-baz tepkimeleri, elektrik devreleri, canlı
+    diseksiyonu vb.) kendi başıma güvenle deneyebilmek derse olan merakımı
+    artırdı.
+    [1]  [2]  [3]  [4]  [5]
+
+11. Kendi değerlerimi değiştirerek (örneğin eğik düzlem açısı, çözelti miktarı,
+    fonksiyon parametreleri) sonucu anında gözlemleyebilmek dersi daha eğlenceli
+    ve ilgi çekici hâle getirdi.
+    [1]  [2]  [3]  [4]  [5]
+
+12. Ders çalışırken veya ödev yaparken Opia platformunu tekrar kullanmak
+    isterim.
+    [1]  [2]  [3]  [4]  [5]
+
+
+--------------------------------------------------------------------------------
+KISIM 3: SİSTEM KULLANILABİLİRLİK ÖLÇEĞİ (SUS) - ÖĞRENCİ UYARLANMIŞ FORMU
+--------------------------------------------------------------------------------
+[Google Forms Tipi: Doğrusal Ölçek (1-5)]
+Ölçek:
+1 = Kesinlikle Katılmıyorum ... 5 = Kesinlikle Katılıyorum
+
+1. Opia platformunu derslerimde ve bireysel çalışmalarımda sık sık kullanmak
+   isterim.
+   [1]  [2]  [3]  [4]  [5]
+
+2. Opia'yı gereksiz yere karmaşık ve kafa karıştırıcı buldum. (Ters Madde)
+   [1]  [2]  [3]  [4]  [5]
+
+3. Opia'nın kullanımının oldukça kolay olduğunu düşündüm.
+   [1]  [2]  [3]  [4]  [5]
+
+4. Opia'yı kullanabilmek için teknik bilgisi yüksek birinin (öğretmenimin
+   veya bir uzmanın) yardımına sürekli ihtiyaç duyacağımı hissediyorum.
+   (Ters Madde)
+   [1]  [2]  [3]  [4]  [5]
+
+5. Opia içindeki farklı araçların ve ekranların (katalog, simülasyon alanı,
+   ölçüm göstergeleri) birbiriyle uyumlu ve düzenli çalıştığını gördüm.
+   [1]  [2]  [3]  [4]  [5]
+
+6. Opia'nın ekran tasarımında ve araçlarında birbiriyle çelişen, tutarsız çok
+   fazla şey olduğunu düşündüm. (Ters Madde)
+   [1]  [2]  [3]  [4]  [5]
+
+7. Çoğu öğrencinin Opia'yı kullanmayı çok kısa sürede öğrenebileceğini
+   düşünüyorum.
+   [1]  [2]  [3]  [4]  [5]
+
+8. Opia'yı kullanmayı oldukça zahmetli ve yorucu buldum. (Ters Madde)
+   [1]  [2]  [3]  [4]  [5]
+
+9. Opia üzerinde deney veya çizim yaparken kendimi güvende ve kontrol sahibi
+   hissettim (hata yapmaktan çekinmedim).
+   [1]  [2]  [3]  [4]  [5]
+
+10. Opia'yı rahatça kullanmaya başlamadan önce pek çok karmaşık kural ve menü
+    öğrenmem gerekti. (Ters Madde)
+    [1]  [2]  [3]  [4]  [5]
+
+
+[ARAŞTIRMACI PUANLAMA NOTU - GOOGLE FORMS'A EKLENMEZ]
+SUS (System Usability Scale - Brooke, 1996) puanlaması:
+- Tek numaralı maddeler (1, 3, 5, 7, 9): (Verilen Puan - 1)
+- Çift numaralı ters maddeler (2, 4, 6, 8, 10): (5 - Verilen Puan)
+- Elde edilen 10 puan toplanıp 2.5 ile çarpılarak 0-100 aralığında toplam
+  kullanılabilirlik skoru hesaplanır.

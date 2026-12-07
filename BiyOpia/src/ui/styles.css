@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  --bg-app: #f3f6f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e6efe9;
+  --bg-hover: #d9e6dd;
+  --text-primary: #0f172a;
+  --text-secondary: #2c3e33;
+  --text-muted: #52685a;
+  --brand: #14532d;
+  --brand-hover: #166534;
+  --brand-accent: #15803d;
+  --brand-soft: #dcfce7;
+  --brand-soft-text: #14532d;
+  --danger-bg: #fee2e2;
+  --danger-hover: #fecaca;
+  --danger-text: #b91c1c;
+  --warn-bg: #fef3c7;
+  --warn-text: #92400e;
+}
+
+[data-theme="dark"] {
+  --bg-app: #0b120e;
+  --bg-surface: #121c16;
+  --bg-subtle: #1a2820;
+  --bg-hover: #23352b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --brand: #15803d;
+  --brand-hover: #16a34a;
+  --brand-accent: #22c55e;
+  --brand-soft: #132f1e;
+  --brand-soft-text: #86efac;
+  --danger-bg: #3b1518;
+  --danger-hover: #531d21;
+  --danger-text: #fca5a5;
+  --warn-bg: #3b2a0f;
+  --warn-text: #fcd34d;
+}
+
+@layer base {
+  body {
+    font-family: 'Segoe UI Variable Text', 'Segoe UI', 'Liberation Sans', 'DejaVu Sans', sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    overflow: hidden;
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+  }
+
+  code, pre, .font-mono {
+    font-family: 'Cascadia Mono', 'Consolas', 'Liberation Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.smartboard-canvas {
+  touch-action: none;
+  -ms-touch-action: none;
+}
+
+.catalog-card {
+  height: auto;
+  min-height: 118px;
+  padding: 10px 8px;
+  gap: 6px;
+}
+
+[data-perf-tier="low"] * {
+  animation: none !important;
+  transition-duration: 0ms !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-app);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-hover);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+
+html, body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.smartboard-canvas {
+  contain: layout style paint;
+}
+
+.catalog-card {
+  content-visibility: auto;
+  contain-intrinsic-size: 150px 132px;
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="description" content="KimyOpia - Sanal Kimya Laboratuvarı. Okullarda yapılamayan deneyleri güvenle gerçekleştirin.">
+    <title>KimyOpia | Sanal Kimya Laboratuvarı</title>
+    <link rel="stylesheet" href="style.css?v=3.0">
+</head>
+<body>
+    <!-- Üst Başlık Çubuğu -->
+    <header id="app-header">
+        <div class="header-left">
+            <img id="app-logo" src="assets/logo-light.png" alt="KimyOpia" draggable="false">
+        </div>
+        <div class="header-actions">
+            <button type="button" id="perf-toggle" class="header-btn" title="Performans modunu değiştir">Perf: Oto</button>
+            <button type="button" id="theme-toggle" class="header-btn" aria-label="Tema değiştir">Karanlık Tema</button>
+            <button type="button" id="panel-toggle" class="header-btn header-btn-accent" aria-label="Envanteri aç">Envanter</button>
+        </div>
+    </header>
+
+    <div id="app-body">
+        <!-- Ana Çalışma Alanı -->
+        <main id="workspace">
+            <div id="workspace-items"></div>
+            <div id="workspace-empty-state">
+                <div class="empty-state-box">
+                    <span class="empty-state-title">Çalışma Tezgahı Boş</span>
+                    <p>Sağdaki envanterden laboratuvar araçlarını seçerek tezgaha ekleyin.<br>Boş alanı sürükleyerek tezgahı kaydırabilirsiniz.</p>
+                </div>
+            </div>
+
+            <!-- Alt Gezinme ve Görünüm Çubuğu -->
+            <div id="canvas-toolbar" aria-label="Tezgah görünüm kontrolleri">
+                <div class="pan-group" role="group" aria-label="Yön kontrolleri">
+                    <button class="toolbar-btn" data-pan="left" title="Sola kaydır" aria-label="Sola kaydır">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                            <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <button class="toolbar-btn" data-pan="up" title="Yukarı kaydır" aria-label="Yukarı kaydır">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.5 10L8 5.5L12.5 10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <button class="toolbar-btn" data-pan="down" title="Aşağı kaydır" aria-label="Aşağı kaydır">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.5 6L8 10.5L12.5 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <button class="toolbar-btn" data-pan="right" title="Sağa kaydır" aria-label="Sağa kaydır">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <button class="toolbar-btn toolbar-reset" id="view-reset" title="Görünümü merkeze sıfırla">
+                        Merkezle
+                    </button>
+                </div>
+
+                <div class="toolbar-divider"></div>
+
+                <div id="zoom-controls">
+                    <button id="zoom-out" class="toolbar-btn" title="Uzaklaştır" aria-label="Uzaklaştır">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.5 8H12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <span id="zoom-level" title="Yakınlaştırma oranı">100%</span>
+                    <button id="zoom-in" class="toolbar-btn" title="Yakınlaştır" aria-label="Yakınlaştır">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                            <path d="M8 3.5V12.5M3.5 8H12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Canlı Tepkime ve Fizik Motoru Gözlem Kaydı -->
+            <div id="reaction-log" class="hidden" aria-live="polite">
+                <div class="reaction-log-header">
+                    <span class="reaction-log-title">Canlı Tepkime Gözlemi</span>
+                    <button id="reaction-log-clear" title="Kaydı temizle">Temizle</button>
+                </div>
+                <div id="reaction-log-list"></div>
+            </div>
+        </main>
+
+        <div id="panel-backdrop" class="hidden" aria-hidden="true"></div>
+
+        <!-- Sağ Panel (Envanter) -->
+        <aside id="side-panel">
+            <div id="side-panel-mobile-bar">
+                <span class="mobile-sheet-title">Envanter</span>
+                <button type="button" id="panel-close" class="header-btn" aria-label="Envanteri kapat">Kapat</button>
+            </div>
+            <!-- Sekme Seçici -->
+            <div id="tab-selector">
+                <button class="tab-btn active" data-tab="araclar">Araç Gereçler</button>
+                <button class="tab-btn" data-tab="maddeler">Kimyasallar</button>
+                <div id="tab-track">
+                    <div id="tab-indicator"></div>
+                </div>
+            </div>
+
+            <!-- Arama Kutusu -->
+            <div id="search-container">
+                <svg class="search-icon" width="15" height="15" viewBox="0 0 16 16" fill="none">
+                    <circle cx="6.5" cy="6.5" r="5" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M10.5 10.5L14.5 14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <input type="text" id="search-input" placeholder="Araç veya kullanım amacı ara..." autocomplete="off">
+                <button id="search-clear" class="hidden" aria-label="Aramayı temizle">
+                    <svg width="12" height="12" viewBox="0 0 14 14" fill="none">
+                        <path d="M3 3L11 11M11 3L3 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- İçerik Alanı -->
+            <div id="tab-content-wrapper">
+                <div id="tab-content-slider">
+                    <!-- Araçlar -->
+                    <div id="tools-list" class="tab-pane"></div>
+                    <!-- Maddeler -->
+                    <div id="substances-list" class="tab-pane"></div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="assets/tools/manifest.js?v=3.0"></script>
+    <script src="tool-svgs.js?v=3.0"></script>
+    <script src="tool-svgs-v2.js?v=3.0"></script>
+    <script src="chemistry-engine.js?v=3.0"></script>
+    <script src="performance-governor.js?v=3.0"></script>
+    <script src="app.js?v=3.0"></script>
+</body>
+</html>

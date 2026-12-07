@@ -1,0 +1,22 @@
+{
+  "servers": {
+    "recraft-replicate": {
+      "command": "npx",
+      "args": ["-y", "mcp-replicate"],
+      "env": {
+        "REPLICATE_API_TOKEN": "${REPLICATE_API_TOKEN}"
+      }
+    },
+    "fal-image": {
+      "command": "npx",
+      "args": ["-y", "@fal-ai/mcp-server"],
+      "env": {
+        "FAL_KEY": "${FAL_KEY}"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "fizyopia-core-engine",
+  "version": "1.0.0",
+  "description": "Headless Backend / Core Simulation Engine for K-12 STEM & Physics Interactive Laboratory (FizyOpia)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "physics",
+    "simulation",
+    "k12",
+    "stem",
+    "optics",
+    "mechanics",
+    "arduino",
+    "energy"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.7.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
